@@ -8,3 +8,6 @@
 *.webp binary
 *.bmp binary
 *.tiff binary
+*.bat text eol=crlf
+*.command text eol=lf
+*.sh text eol=lf

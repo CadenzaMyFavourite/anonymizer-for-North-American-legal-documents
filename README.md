@@ -38,8 +38,8 @@ Built for lawyers, paralegals, and compliance teams who need to redact sensitive
 1. Download the latest zip from **[Releases](../../releases)**
 2. Unzip anywhere (e.g., Desktop)
 3. Double-click:
-   - **macOS**: `【请双击我！】启动脱敏工具.command`
-   - **Windows**: `启动脱敏工具.bat`
+   - **macOS**: `Start-Anonymizer.command`
+   - **Windows**: `Start-Anonymizer.bat`
 4. First run auto-installs dependencies and downloads the NER model (~400 MB)
 5. Browser opens at `http://127.0.0.1:8080` — start using immediately
 6. Subsequent launches skip to step 5 (everything cached)
@@ -149,8 +149,8 @@ Apache License 2.0 — see [LICENSE](LICENSE).
 1. 在右侧 **[Releases](../../releases)** 页下载最新版 zip
 2. 解压到任意位置（如桌面）
 3. 双击：
-   - **macOS**：`【请双击我！】启动脱敏工具.command`
-   - **Windows**：`启动脱敏工具.bat`
+   - **macOS**：`Start-Anonymizer.command`
+   - **Windows**：`Start-Anonymizer.bat`
 4. 首次启动自动安装依赖、下载中文 NER 模型（~400MB，3-5 分钟）
 5. 浏览器自动打开 `http://127.0.0.1:8080`，开始用
 6. 以后再启动直接到第 5 步（依赖和模型已缓存）
