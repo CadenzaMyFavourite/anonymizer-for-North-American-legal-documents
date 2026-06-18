@@ -1,0 +1,19 @@
+Legal Document Anonymizer for North America
+
+This repository is derived from "Legal Anonymizer" by Rainbow Wong
+(copyright 2026 Huang Lingbao / Rainbow Wong), licensed under the
+Apache License, Version 2.0. The original Apache 2.0 license text is
+preserved in LICENSE.
+
+Modifications in this derivative version include North American default
+PII detection rules, English and romanized-name handling, English first-use
+documentation, and related regression tests.
+
+No third-party images, stock artwork, proprietary guide text, or external
+article/book excerpts are included in the generated First-Use-Guide.pdf.
+The PDF is generated from generate_guide.py in this repository.
+
+Third-party runtime dependencies remain under their own licenses. In
+particular, PyMuPDF is listed by the project as AGPL-3.0/commercial; users
+who distribute or deploy this tool should review and comply with the
+licenses of all dependencies listed in requirements.txt and DISCLAIMER.md.

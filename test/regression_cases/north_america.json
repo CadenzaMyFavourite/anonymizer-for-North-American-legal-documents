@@ -1,0 +1,38 @@
+[
+  {
+    "name": "US legal intake with English and romanized names",
+    "text": "Plaintiff: Jane Miller, residing at 2025 Mission Street, San Francisco, CA 94110, USA. Defendant Li Wei is represented by John Smith (CEO). Phone +1 (212) 555-0198, SSN 123-45-6789, ITIN 912-70-1234, EIN: 12-3456789. Case No. 1:23-cv-04567; access token: sk-proj-abcdEFGH1234ijklMNOP5678.",
+    "must_detect": [
+      {"text": "Jane Miller", "type": "person"},
+      {"text": "Li Wei", "type": "person"},
+      {"text": "John Smith", "type": "person"},
+      {"text": "2025 Mission Street, San Francisco, CA 94110, USA", "type": "full_address"},
+      {"text": "+1 (212) 555-0198", "type": "phone"},
+      {"text": "123-45-6789", "type": "ssn"},
+      {"text": "912-70-1234", "type": "itin"},
+      {"text": "12-3456789", "type": "ein"},
+      {"text": "1:23-cv-04567", "type": "case_number"},
+      {"text": "sk-proj-abcdEFGH1234ijklMNOP5678", "type": "secret"}
+    ],
+    "must_not_detect": [
+      {"text": "912-70-1234", "type": "ssn"},
+      {"text": "United States", "type": "person"}
+    ]
+  },
+  {
+    "name": "Canadian address identifiers and Chinese diaspora name",
+    "text": "Applicant: Jennifer Chen lives at 123 Queen Street West, Toronto, ON M5V 2T6, Canada. Postal Code: M5V 2T6. SIN: 123-456-789. Driver's license D1234-56789. Routing number 021000021. Account No. 123456789012.",
+    "must_detect": [
+      {"text": "Jennifer Chen", "type": "person"},
+      {"text": "123 Queen Street West, Toronto, ON M5V 2T6, Canada", "type": "full_address"},
+      {"text": "M5V 2T6", "type": "postal_code"},
+      {"text": "123-456-789", "type": "sin"},
+      {"text": "D1234-56789", "type": "driver_license"},
+      {"text": "021000021", "type": "routing_number"},
+      {"text": "123456789012", "type": "bank_account"}
+    ],
+    "must_not_detect": [
+      {"text": "Canada", "type": "person"}
+    ]
+  }
+]
